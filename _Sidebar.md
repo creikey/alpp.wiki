@@ -1,0 +1,1 @@
+![fuck you old browser ass](https://wiki.allegro.cc/pub/2/2a/Alex.gif)
